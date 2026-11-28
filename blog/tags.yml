@@ -6,6 +6,14 @@ thowans-mod-utilities:
   label: "Thowan's Mod Utilities"
   description: Development updates for My core VotV Utility mod.
   permalink: /mod-utilities
+eminence:
+  label: "Eminence"
+  description: Development updates for the Eminence VotV content mod.
+  permalink: /eminence
+alpha-base-improvements:
+  label: "Alpha Base Improvements"
+  description: Development updates for the Alpha Base Improvements VotV content mod.
+  permalink: /alpha-base-improvements
 website:
   label: Website
   description: Updates to thowan-codes.github.io.
